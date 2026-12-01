@@ -1,0 +1,6 @@
+{
+  "entity": "ThatMob",
+  "adaptive_dialogue": true,
+  "max_block_light": 7,
+  "editions": ["JE-1.21.x", "BE-26.40"]
+}
